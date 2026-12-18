@@ -8,7 +8,7 @@
    "rev": "7e9d77fab510e87f6ea2d5f5cb7e528bc9feec02",
    "name": "TrustAnnotations",
    "manifestFile": "lake-manifest.json",
-   "inputRev": "main",
+   "inputRev": "lean-v4.37.0",
    "inherited": false,
    "configFile": "lakefile.toml"}],
  "name": "WellDefined",
